@@ -31,9 +31,18 @@ agent knows exactly what to build, where it goes, and what to leave alone.
 **Option 2: by hand**
 
 1. Click **Code → Download ZIP** on this page and unzip it.
-2. Copy the `blueprint` folder into `~/.claude/skills/`.
-   (On a Mac, press ⌘ Shift G in Finder and paste `~/.claude/skills` to find it.)
+2. Copy the `blueprint` folder into your Claude skills folder:
+   - **Mac:** `~/.claude/skills/`
+     In Finder, press ⌘ Shift G and paste `~/.claude/skills`.
+   - **Windows:** `%USERPROFILE%\.claude\skills\`
+     In File Explorer, click the address bar, paste `%USERPROFILE%\.claude\skills` and press Enter.
+   - **Linux:** `~/.claude/skills/`
+   If the `skills` folder doesn't exist yet, create it.
 3. Restart Claude Code.
+
+You should end up with `.../.claude/skills/blueprint/SKILL.md`.
+
+On Windows, %USERPROFILE% is the user's home folder, usually C:\Users\TheirName. Pasting it into the address bar works even though .claude is a hidden folder.
 
 ## How to use it
 
